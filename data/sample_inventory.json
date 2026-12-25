@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-12-25T12:00:00+00:00",
+  "count": 9,
+  "products": [
+    {
+      "product_id": "EL-101",
+      "category": "Electronics",
+      "name": "Wireless Noise-Canceling Headphones",
+      "price": 149.99,
+      "quantity": 12,
+      "reorder_level": 5,
+      "brand": "SoundCore",
+      "warranty_months": 24
+    },
+    {
+      "product_id": "EL-102",
+      "category": "Electronics",
+      "name": "Mechanical Keyboard",
+      "price": 89.5,
+      "quantity": 4,
+      "reorder_level": 5,
+      "brand": "KeyForge",
+      "warranty_months": 18
+    },
+    {
+      "product_id": "EL-103",
+      "category": "Electronics",
+      "name": "USB-C Docking Station",
+      "price": 119.0,
+      "quantity": 15,
+      "reorder_level": 6,
+      "brand": "VoltLink",
+      "warranty_months": 12
+    },
+    {
+      "product_id": "CL-201",
+      "category": "Clothing",
+      "name": "Classic Crewneck T-Shirt",
+      "price": 24.99,
+      "quantity": 40,
+      "reorder_level": 10,
+      "size": "M",
+      "color": "Navy",
+      "material": "Cotton"
+    },
+    {
+      "product_id": "CL-202",
+      "category": "Clothing",
+      "name": "Waterproof Trail Jacket",
+      "price": 114.95,
+      "quantity": 3,
+      "reorder_level": 8,
+      "size": "L",
+      "color": "Forest Green",
+      "material": "Recycled Polyester"
+    },
+    {
+      "product_id": "CL-203",
+      "category": "Clothing",
+      "name": "Everyday Fleece Hoodie",
+      "price": 49.0,
+      "quantity": 18,
+      "reorder_level": 6,
+      "size": "XL",
+      "color": "Charcoal",
+      "material": "Cotton Blend"
+    },
+    {
+      "product_id": "GR-301",
+      "category": "Grocery",
+      "name": "Organic Whole Bean Coffee",
+      "price": 16.5,
+      "quantity": 25,
+      "reorder_level": 10,
+      "expiry_date": "2027-06-30",
+      "weight_kg": 1.0,
+      "perishable": false
+    },
+    {
+      "product_id": "GR-302",
+      "category": "Grocery",
+      "name": "Almond Milk Unsweetened",
+      "price": 4.49,
+      "quantity": 6,
+      "reorder_level": 12,
+      "expiry_date": "2027-01-15",
+      "weight_kg": 0.946,
+      "perishable": true
+    },
+    {
+      "product_id": "GR-303",
+      "category": "Grocery",
+      "name": "Rolled Oats Bulk Pack",
+      "price": 7.25,
+      "quantity": 30,
+      "reorder_level": 10,
+      "expiry_date": "2027-09-01",
+      "weight_kg": 2.0,
+      "perishable": false
+    }
+  ]
+}
